@@ -28,6 +28,11 @@ This runbook should be performed by the DevSecOps.
 
 1. Open a web browser > Navigate to the GitHub project > Settings > Secrets and variables > Actions > Secrets > Click **New repository secret**
   * `OPENAI_API_KEY`: Your ChatGPT API key.
+  * `REGISTRY_USER`: Your Container Registry username.
+  * `REGISTRY_PASS`: Your Container Registry password or personal access token.
+
+2. Select Variables > Click **New repository variable**
+  * `REGISTRY_NAME`: Your Container Registry name, e.g. `ghrc.io`.
   * `DOCKER`: `docker`
   * `DOCKER_IMAGE`: `ghcr.io/dennislwm/fabric`
   * `DOCKER_TAG_VERSION`: `amd64-v1.4.21`
