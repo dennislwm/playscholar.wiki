@@ -4,10 +4,12 @@ This project uses several methods and products to optimize your workflow.
 
 * Uses a version control system (**GitHub**) to track your changes and collaborate with others.
 * Uses a diagram as code tool (**Mermaid**) to draw any system design or diagram.
-* Uses a Python LLM-enabled CLI (**[fabric](https://github.com/danielmiessler/fabric)**) to automate summarization of a transcript.
+* Uses a Golang LLM-enabled CLI (**[fabric](https://github.com/danielmiessler/fabric)**) to automate summarization of a transcript.
 * Uses a cloud LLM (**ChatGPT**) to provide an LLM API function.
 * Uses a cloud API (**Jina Reader**) to convert the content from a URL into clean, LLM-friendly text.
 * Uses a build tool (**Makefile**) to automate your build tasks.
+* Uses a containerization platform (**Docker**) to run your application in any environment.
+* Uses a distroless container image (**[distroless](https://github.com/GoogleContainerTools/distroless)**) to minimize an image size and attack vector.
 * Uses a continuous integration pipeline (**GitHub Actions**) to process a backend server using ephemeral runners.
 * Uses an artifactory (**ghcr.io**) to store and pull your image.
 * Uses a cloud workflow automation and integration tool (**Pipedream**) to integrate the different services.

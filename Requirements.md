@@ -7,3 +7,4 @@
 
 * OpenAI ChatGPT API account
   * `OPENAI_API_KEY`
+* GitHub account
