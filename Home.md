@@ -5,3 +5,4 @@
 * [Requirements](Requirements)
 * [Installation and Configuration](Installation)
 * [Execution](Execution)
+* [Fabric Patterns](Patterns)
